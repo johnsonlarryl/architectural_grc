@@ -21,6 +21,7 @@
   - [Architectural Governance Part II](https://medium.com/@johnson.larry.l/a-i-governance-risk-and-compliance-grc-series-architectural-governance-part-ii-a3d2e5ee68d4)
   - [Architectural Governance Case Study](https://medium.com/@johnson.larry.l/a-i-governance-risk-and-compliance-grc-series-architectural-governance-case-study-e5b33a1b3a38)
     - [Fitness Function for LLM Latency](docs/architectural_governance_case_study/README.md)
+  - [Architectural Governance Risk Management Part I](https://medium.com/i-did-a-thing/a-i-governance-risk-and-compliance-grc-series-architectural-risk-management-dfd67900527e)
 - [Lessons in A.I. from a Budding Machine Learning Engineer]()
   - [Introduction](https://www.linkedin.com/pulse/i-did-thing-part-lessons-ai-from-budding-machine-learning-johnson/?trackingId=%2FaLqrzghRQ%2B6Pzh6qY07Cw%3D%3D)
   - [Data Literacy](https://www.linkedin.com/pulse/lessons-ai-from-budding-machine-learning-engineer-data-johnson/)
