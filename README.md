@@ -8,13 +8,13 @@
 - [Getting Started](#getting-started)
   - [Prerequisites](#prerequisites)
 - [Preface - Technology is Fleeting; Design is Forever](https://medium.com/i-did-a-thing/technology-is-fleeting-design-is-forever-ab894395dfb2)
-- [A.I. Readiness]()
+- A.I. Readiness
   - [Value Stream Mapping and Organizational Leadership](https://medium.com/i-did-a-thing/a-i-readiness-series-value-stream-mapping-and-organizational-leadership-9fd4d4d2ea0c)
   - [Data Architecture and Governance](https://medium.com/i-did-a-thing/a-i-readiness-series-data-architecture-and-governance-d79fe774518b)
-- [A.I. Quality Control]()
+- A.I. Quality Control
   - [Software Development Life Cycle](https://medium.com/i-did-a-thing/a-i-quality-control-series-software-development-life-cycle-bc5f1ea84505)
   - [Automated Testing - Happy Birthday JUnit](https://www.linkedin.com/pulse/happy-birthday-junit-larry-johnson-x9xec/)
-- [A.I. Governance, Risk, and Compliance (GRC)]()
+- A.I. Governance, Risk, and Compliance (GRC)
   - [Introduction](https://medium.com/i-did-a-thing/a-i-governance-risk-and-compliance-grc-series-introduction-to-a-i-grc-f539c3b322a3)
   - [Managing GRC Through First Principles](https://medium.com/i-did-a-thing/a-i-governance-risk-and-compliance-grc-series-managing-grc-through-first-principles-33a7723c4787)
   - [Architectural Governance Part I](https://medium.com/i-did-a-thing/a-i-governance-risk-and-compliance-grc-series-architectural-governance-part-i-ac80e5386d50)
@@ -23,7 +23,7 @@
     - [Fitness Function for LLM Latency](docs/architectural_governance_case_study/README.md)
   - [Architectural Governance Risk Management Part I](https://medium.com/i-did-a-thing/a-i-governance-risk-and-compliance-grc-series-architectural-risk-management-dfd67900527e)
   - [Architectural Risk Management Archetypes](https://medium.com/i-did-a-thing/a-i-governance-risk-and-compliance-grc-series-architectural-risk-management-archetypes-99446a9919e6)
-- [Lessons in A.I. from a Budding Machine Learning Engineer]()
+- Lessons in A.I. from a Budding Machine Learning Engineer
   - [Introduction](https://www.linkedin.com/pulse/i-did-thing-part-lessons-ai-from-budding-machine-learning-johnson/?trackingId=%2FaLqrzghRQ%2B6Pzh6qY07Cw%3D%3D)
   - [Data Literacy](https://www.linkedin.com/pulse/lessons-ai-from-budding-machine-learning-engineer-data-johnson/)
   - [Sweet Potato Pie](https://www.linkedin.com/pulse/lessons-ai-from-budding-machine-learning-engineer-sweet-johnson/)
@@ -50,7 +50,9 @@ These instructions will get you a copy of the project up and running on your loc
 ## Overview
 Artificial Intelligence is no longer just a technical discipline—it is an organizational capability that brings together data, models, governance, and decision-making into a unified system. This body of work explores AI not only from the perspective of building machine learning models, but also through the broader lenses of data literacy, system design, and enterprise-scale decision intelligence. 
 
-The journey begins discussing how AI systems become embedded in enterprise environments, Architectural Governance, Risk, and Compliance (GRC) becomes essential. Governance is no longer a static checkpoint but an integrated, continuous process within the architecture itself. By embedding fitness functions and automated validation into the development lifecycle, organizations can ensure that AI systems remain reliable, explainable, and aligned with both regulatory requirements and business objectives. This approach transforms governance into a dynamic capability—one that evolves alongside the system while maintaining accountability and trust.
+The journey begins discussing A.I. readiness or how organizations that ensure they are assessing their organizational maturity to consume new technologies.  Part of this roadmap ultimate execution is putting in quality controls, so that as your organization scales and matures you have synergy between your people, processes, and technologies.
+
+When then sojourn to how AI systems become embedded in enterprise environments, Architectural Governance, Risk, and Compliance (GRC) becomes essential. Governance is no longer a static checkpoint but an integrated, continuous process within the architecture itself. By embedding fitness functions and automated validation into the development lifecycle, organizations can ensure that AI systems remain reliable, explainable, and aligned with both regulatory requirements and business objectives. This approach transforms governance into a dynamic capability—one that evolves alongside the system while maintaining accountability and trust.
 
 We next journey with the A.I. alchemists with foundational insights in *Lessons in A.I. from a Budding Machine Learning Engineer*, where practical experience shapes an understanding of how AI systems are developed in real-world environments. From there, *Data Literacy* emphasizes the importance of understanding data as the core ingredient in any intelligent system.
 
