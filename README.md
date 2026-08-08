@@ -32,7 +32,7 @@
   - [Getting to the Core - Part II](https://medium.com/@johnson.larry.l/lessons-in-a-i-from-a-budding-machine-learning-engineer-getting-to-the-core-part-ii-5bc78109eb37)
   - [Finding the Right Recipe](https://medium.com/@johnson.larry.l/lessons-in-a-i-from-a-budding-machine-learning-engineer-finding-the-right-recipe-f34772386891)
   - [A Brief Introduction to Reinforcement Learning Part I](https://medium.com/@johnson.larry.l/lessons-in-a-i-0e164c405a0d)
-  - [A Brief Introduction to Reinforcement Learning Part II](https://medium.com/@johnson.larry.l/lessons-in-a-i-from-a-budding-machine-learning-engineer-getting-to-the-core-part-ii-5bc78109eb37)
+  - [A Brief Introduction to Reinforcement Learning Part II](https://medium.com/@johnson.larry.l/lessons-in-a-i-2b60a9a729c9)
 - [License](#license)
 ## Getting Started
 
